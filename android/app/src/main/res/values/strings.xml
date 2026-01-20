@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Prayer Lock</string>
+    <string name="accessibility_service_label">Prayer Lock App Blocker</string>
+    <string name="accessibility_service_description">Prayer Lock uses this service to detect when you open apps you\'ve chosen to protect. When a protected app is opened, you\'ll be asked to pause and pray before continuing. Your data stays on your device.</string>
+</resources>

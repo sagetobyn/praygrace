@@ -1,0 +1,19 @@
+.gradle
+.idea
+*.iml
+local.properties
+*.hprof
+*.keystore
+!debug.keystore
+
+# Build
+/build
+/app/build
+/captures
+
+# NDK
+.cxx
+.externalNativeBuild
+
+# Generated
+generated/
